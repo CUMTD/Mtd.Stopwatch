@@ -19,5 +19,11 @@ internal class ShapeConfiguration : IEntityTypeConfiguration<Shape>
 			.HasColumnName("Id")
 			.HasMaxLength(60)
 			.IsRequired();
+
+		builder
+			.Property(s => s.EncodedPolyline)
+			.HasColumnName("EncodedPolyline")
+			.HasColumnType("varchar(max)")
+			.IsRequired();
 	}
 }
